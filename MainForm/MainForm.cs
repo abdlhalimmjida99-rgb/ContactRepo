@@ -9,6 +9,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using FormContactCard;
 using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 namespace MainForm
 {
@@ -95,6 +96,12 @@ namespace MainForm
         private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
 
+        }
+
+        private void showCardToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            clsCard form = new clsCard((int)dataGridView1.CurrentRow.Cells[0].Value);
+            form.ShowDialog();
         }
     }
 }

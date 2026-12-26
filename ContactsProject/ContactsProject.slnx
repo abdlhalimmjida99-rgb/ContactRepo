@@ -1,7 +1,8 @@
 <Solution>
   <Project Path="../ConnectionSettng/ConnectionSettng.csproj" Id="f8fd6c52-c919-4707-8487-1ee6974a96dd" />
-  <Project Path="../DataContacts/DataContacts.csproj" Id="ae5ce2f9-1a8e-40fa-989a-8e04467d091e" />
   <Project Path="../Contact/Contact.csproj" Id="cf835377-120b-45c3-9a53-9af14c928211" />
+  <Project Path="../DataContacts/DataContacts.csproj" Id="ae5ce2f9-1a8e-40fa-989a-8e04467d091e" />
+  <Project Path="../FormContactCard/FormContactCard.csproj" Id="3c151b24-1e54-45bc-99e3-f77c5c024f4f" />
   <Project Path="../Formr2ToAddAndUpdateContact/Formr2ToAddAndUpdateContact.csproj" Id="ec09fa14-1d30-49c2-8b3e-aa1bc59f11fb" />
   <Project Path="../MainForm/MainForm.csproj" Id="ff55cd06-f3d7-4c95-9750-446818e09746" />
   <Project Path="ContactsProject.csproj" Id="b321a8fd-5325-4620-b9e3-fc8b9c297ad0" />

@@ -84,6 +84,10 @@
       <Project>{cf835377-120b-45c3-9a53-9af14c928211}</Project>
       <Name>Contact</Name>
     </ProjectReference>
+    <ProjectReference Include="..\FormContactCard\FormContactCard.csproj">
+      <Project>{3c151b24-1e54-45bc-99e3-f77c5c024f4f}</Project>
+      <Name>FormContactCard</Name>
+    </ProjectReference>
     <ProjectReference Include="..\Formr2ToAddAndUpdateContact\Formr2ToAddAndUpdateContact.csproj">
       <Project>{ec09fa14-1d30-49c2-8b3e-aa1bc59f11fb}</Project>
       <Name>Formr2ToAddAndUpdateContact</Name>
