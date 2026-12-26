@@ -8,6 +8,6 @@ namespace ConnectionSetting
 {
     public class clsConnectionSitting                                
     {
-        public static string ConnactionString = "Server=.;Database=PhoneBook;User Id=sa;Password=12345;";
+        public static string ConnactionString = "Server=.;Database=PhoneBook;Trusted_Connection=True;";
     }
 }

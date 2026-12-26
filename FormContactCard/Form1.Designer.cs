@@ -39,6 +39,7 @@
             this.Controls.Add(this.clsCtrCard1);
             this.Name = "clsCard";
             this.Text = "Form1";
+            this.Load += new System.EventHandler(this.clsCard_Load_4);
             this.ResumeLayout(false);
 
         }

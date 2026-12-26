@@ -25,12 +25,7 @@ namespace FormContactCard
             {
                DataTable Dt = clsContacts.FindByID(ID);
 
-            if (Dt.Rows.Count == 0)
-            {
-               
-                MessageBox.Show("No contact with ID = " + ID, "Not Found");
-                return;
-            }
+            
 
             DataRow Row = Dt.Rows[0];
             _IDlb.Text = Row["ContactID"].ToString();

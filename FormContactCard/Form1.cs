@@ -58,5 +58,10 @@ namespace FormContactCard
         {
             clsCtrCard1.LoadinfoCard(_ContactID);
         }
+
+        private void clsCard_Load_4(object sender, EventArgs e)
+        {
+
+        }
     }
 }
